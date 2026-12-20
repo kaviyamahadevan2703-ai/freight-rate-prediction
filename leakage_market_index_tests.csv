@@ -1,0 +1,6 @@
+test,MAE
+real market_index (as shipped),99.88082117775993
+market_index SHUFFLED across test rows,99.88324853667667
+market_index replaced by its DATE median (no row-level part),99.88703229722502
+market_index withheld for test month,99.88703229722502
+original hybrid (never uses market_index),97.78746119540997

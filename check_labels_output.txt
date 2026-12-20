@@ -1,0 +1,11 @@
+december-chart-inputs.csv              rows=    31 has_posted_rate=False Nov-Dec rows=    31 Nov-Dec rows WITH posted_rate=0
+train-test.csv                         rows= 48000 has_posted_rate=True  Nov-Dec rows=     0 Nov-Dec rows WITH posted_rate=0
+validation-predictions-template.csv    rows= 12000 has_posted_rate=False Nov-Dec rows=     0 Nov-Dec rows WITH posted_rate=0
+validation.csv                         rows= 12000 has_posted_rate=False Nov-Dec rows= 12000 Nov-Dec rows WITH posted_rate=0
+
+template predicted_rate non-null: 0 of 12000 (an empty prediction slot, not actuals)
+december-chart-inputs predicted_rate non-null: 0 of 31 | distinct values: 0
+
+Microsoft_Services_Store.winmd: 5120 bytes, starts with b'MZ' (Windows PE metadata stub), mentions of 'posted_rate': 0
+
+CONCLUSION: Nov-Dec 2025 actual posted_rate available in uploads -> NO

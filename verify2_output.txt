@@ -1,0 +1,30 @@
+=== A. Is the market-index mechanism even ACTIVE on the validation file? (hinge activates only above 1.1) ===
+train Jan-Oct        market_index min 0.676 mean 1.083 max 1.468 | rows > 1.1:  20308 (42.31%) | missing 374
+train Sep-Oct        market_index min 0.676 mean 0.926 max 1.141 | rows > 1.1:     25 (0.26%) | missing 73
+validation Nov-Dec   market_index min 0.724 mean 0.927 max 1.099 | rows > 1.1:      0 (0.00%) | missing 249
+validation: date-level median index range [0.823, 1.045] | Nov mean 0.919 Dec mean 0.935
+
+=== B. Row-level market_index vs labels, WITHIN each date (removes the date-level market component) ===
+within-date corr(market_index deviation, label residual) = +0.0783  (n=46963; |r| < 0.02 means no per-row label information)
+within-date corr(quote_signal deviation, label residual) = +0.0650  (for reference; quote_signal is NOT used by either model)
+
+=== C. What drives the ensemble-vs-original difference on the calm Sep-Oct backtest? (train Jan-Aug, test Sep+Oct pooled) ===
+                                                 variant     MAE  MAPE_pct
+                             original hybrid (submitted)  97.787     4.308
+     stable member (original architecture, fixed rounds)  97.676     4.298
+market member as shipped (hinge + recency 45d + lane TE) 105.902     4.621
+                           ... without recency weighting 130.784     5.647
+                        ... without lane target encoding 105.814     4.617
+                                ... without market hinge  96.875     4.261
+                       ... recency 90 days instead of 45 109.836     4.791
+                                          final ensemble  99.881     4.380
+
+=== D. Overfitting, same rows: in-sample error vs out-of-fold error (final models fit on all Jan-Oct data) ===
+            model  in_sample_MAE  out_of_fold_MAE  in_sample_MAPE  out_of_fold_MAPE  MAE_gap_pct
+  original_hybrid         114.74           117.02            5.11              5.20         1.99
+improved_ensemble         107.93           110.26            4.86              4.96         2.16
+(note: random folds mix months, which handicaps the recency-weighted ensemble; the forward-in-time backtests above are the fairer test)
+
+real	0m58.940s
+user	0m58.345s
+sys	0m0.347s

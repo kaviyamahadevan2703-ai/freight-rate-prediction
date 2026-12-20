@@ -1,0 +1,13 @@
+variant,subset,n,sumAE,MAE
+abs+median (original),all,19194,1955140.7590870413,101.86
+abs+median (original),missing_weight_rows,123,10918.949132095395,88.77
+abs+median (original),negative_weight_rows,96,7028.152232367662,73.21
+abs+median (original),normal_weight_rows,18975,1937193.6577225782,102.09
+abs+median+missing_indicator,all,19194,1955298.0333269183,101.87
+abs+median+missing_indicator,missing_weight_rows,123,10825.666677609139,88.01
+abs+median+missing_indicator,negative_weight_rows,96,6992.767004520818,72.84
+abs+median+missing_indicator,normal_weight_rows,18975,1937479.599644788,102.11
+raw weight (negatives kept),all,19194,1961474.542562297,102.19
+raw weight (negatives kept),missing_weight_rows,123,10881.605372702783,88.47
+raw weight (negatives kept),negative_weight_rows,96,12034.26312903519,125.36
+raw weight (negatives kept),normal_weight_rows,18975,1938558.674060559,102.16

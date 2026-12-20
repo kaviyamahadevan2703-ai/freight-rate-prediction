@@ -1,0 +1,7 @@
+model,fit_s_best_of3_fulltrain(48k),predict_s_12k,extra_peak_RSS_MB,total_peak_RSS_MB,pickle_KB,n_trees,n_leaves,n_linear_coefs
+naive_median,0.007,0.0013,0.0,176,1,0,0,0
+huber_linear,0.696,0.0058,12.5,188,49,0,0,19
+gbm_alone,1.118,0.1126,0.0,175,1050,300,9300,0
+random_forest,9.302,0.2191,59.2,235,32962,200,234133,0
+extra_trees,5.443,0.2812,176.3,352,89929,200,639234,0
+hybrid_original,1.181,0.0705,16.1,192,612,160,4960,19

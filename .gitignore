@@ -1,0 +1,13 @@
+# Spotter assessment datasets: keep private (never upload to a public repo)
+data/train_test.csv
+data/validation.csv
+data/validation_predictions_template.csv
+# files that contain rows copied from those datasets
+verification/backtest_W1_sep_oct_actual_vs_predicted.csv
+verification/backtest_W1_largest_errors.csv
+verification/verify_output.txt
+verification/*_FULL_with_sample_rows.md
+# generated clutter
+__pycache__/
+*.pkl
+.DS_Store

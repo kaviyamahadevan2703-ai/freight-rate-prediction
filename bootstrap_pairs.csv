@@ -1,0 +1,8 @@
+A,B,dMAE,MAE_lo,MAE_hi,P_A_better_MAE,dMAPE_pct,MAPE_lo,MAPE_hi,P_A_better_MAPE
+hybrid_original,gbm_alone,-0.698,-1.0,-0.384,1.0,-0.042,-0.056,-0.029,1.0
+hybrid_original,huber_linear,-13.658,-14.381,-12.925,1.0,-0.796,-0.832,-0.759,1.0
+hybrid_original,random_forest,-7.623,-8.744,-6.491,1.0,-0.369,-0.416,-0.321,1.0
+hybrid_original,extra_trees,-9.321,-10.306,-8.312,1.0,-0.431,-0.474,-0.389,1.0
+hybrid_original,hybrid_fixed_iter,-0.073,-0.246,0.095,0.797,-0.002,-0.008,0.004,0.728
+gbm_alone,random_forest,-6.925,-8.019,-5.825,1.0,-0.327,-0.369,-0.283,1.0
+gbm_alone,huber_linear,-12.961,-13.689,-12.227,1.0,-0.754,-0.792,-0.716,1.0
