@@ -11,3 +11,7 @@ verification/*_FULL_with_sample_rows.md
 __pycache__/
 *.pkl
 .DS_Store
+
+# Local generated model outputs
+outputs/
+scorer_results/candidate_december.png

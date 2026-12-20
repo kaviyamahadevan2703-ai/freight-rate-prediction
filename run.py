@@ -12,7 +12,7 @@ import pandas as pd
 from model import FreightEnsemble, FreightHybrid
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
+ROOT = HERE
 
 
 def metrics(y, p):
