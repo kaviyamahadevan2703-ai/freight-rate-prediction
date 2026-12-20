@@ -6,7 +6,7 @@ from sklearn.ensemble import (HistGradientBoostingRegressor, RandomForestRegress
 from sklearn.linear_model import HuberRegressor
 from sklearn.preprocessing import SplineTransformer
 
-D = "../data/"
+D = "/data/"
 EQ = {"Dry Van": 0, "Flatbed": 1, "Reefer": 2}
 GEO = ["pickup_lat", "pickup_lon", "delivery_lat", "delivery_lon"]
 
